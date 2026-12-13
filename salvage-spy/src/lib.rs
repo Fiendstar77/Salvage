@@ -1,0 +1,1 @@
+//! SPY bus component scaffold.

@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "salvage-core",
+    "salvage-probe",
+    "salvage-spy",
+    "salvage-tui",
+    "salvage-node",
+]
+resolver = "2"
