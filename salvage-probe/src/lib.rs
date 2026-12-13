@@ -172,6 +172,7 @@ impl FingerprintStore {
     }
 
     pub fn get(&self, hostname: &str) -> rusqlite::Result<Option<NodeFingerprint>> {
+        let _snapshot = self.connection.unchecked_transaction()?;
         let fingerprint = self
             .connection
             .query_row(
