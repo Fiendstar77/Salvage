@@ -1,7 +1,12 @@
 # Contract note
 
-Guide for the Salvage work. This note is not a measured result. It does not
-claim that a tower already finishes its jobs.
+Guide for the Salvage work. The six sessions below are not done.
+
+## Demo
+
+`salvage-demo` is a small run of the success shape: 24 mixed nodes, one fixed
+seed, kills, throttles, partitions, and a second run of that seed. `cargo run -p
+salvage-demo -- 7` prints it. The demo is not sessions 2 through 6.
 
 ## Success
 

@@ -3,6 +3,8 @@ Open-source deterministic cluster orchestrator, I3C/CAN-FD telemetry daemon, and
 
 The contract guide is [CONTRACT_NOTE.md](CONTRACT_NOTE.md).
 
+Run `cargo run -p salvage-demo -- 7` for the small fixed-seed tower.
+
 ## Workspace
 
 - `salvage-core`: shared node, state, and telemetry types.
